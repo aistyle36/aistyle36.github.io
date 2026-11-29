@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>НейроСтиль — Инфографика для маркетплейсов</title>
+<meta name="description" content="Продающая инфографика и карточки товаров для Wildberries, Ozon и Яндекс Маркета. Бесплатный экспресс-аудит карточки за 30 секунд, примеры кейсов с логикой слайдов.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<style>
+  :root{
+    --dark:#2d1b12; --accent:#c9a46a; --accent2:#f3d9c6; --bg:#faf6f1; --text:#3a2a20;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .container{max-width:1100px;margin:0 auto;padding:0 20px}
+  h2{font-size:1.9rem;margin-bottom:.5em}
+  .sub{opacity:.75;margin-bottom:2rem}
+
+  /* header */
+  header{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06);position:sticky;top:0;z-index:50}
+  .header-inner{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
+  .logo-wrap{display:flex;align-items:center;gap:12px}
+  .logo-wrap img{height:52px;width:52px;object-fit:contain}
+  .logo-wrap b{font-size:1.15rem}
+  nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+  nav a{text-decoration:none;opacity:.8}
+  nav a:hover{opacity:1;color:var(--accent)}
+  .btn{display:inline-block;padding:11px 22px;border-radius:30px;text-decoration:none;font-weight:600;transition:.2s}
+  .btn-max{background:#7b4dd8;color:#fff}
+  .btn-max:hover{background:#6738c0}
+  .btn-vk{background:#a678e0;color:#fff}
+  .btn-vk:hover{background:#8f5ccf}
+  .btn-outline{border:2px solid var(--accent);color:var(--dark)}
+  .btn-outline:hover{background:var(--accent);color:#fff}
+  .btn-dark{background:#432f1e;color:#fff}
+  .btn-dark:hover{background:#5c4230}
+  .burger{display:none;border:1px solid #e2d5c5;background:#fff;border-radius:12px;width:44px;height:44px;font-size:1.5rem;line-height:1;cursor:pointer;color:var(--dark)}
+  .burger:hover{border-color:var(--accent)}
+
+  /* hero */
+  .hero{background:linear-gradient(135deg,#f7ead9,#f3d9c6);padding:70px 0;text-align:center}
+  .hero .tag{letter-spacing:.2em;font-size:.8rem;opacity:.7}
+  .hero h1{font-size:2.4rem;margin:.4em 0}
+  .hero p{max-width:640px;margin:0 auto 1.6rem;opacity:.85}
+  .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  /* audit */
+  section{padding:64px 0}
+  .audit-card{background:#fff;border-radius:18px;padding:32px;box-shadow:0 4px 24px rgba(0,0,0,.07)}
+  .audit-item{display:block;margin:10px 0;padding:12px 14px;border:1px solid #eadfd2;border-radius:12px;cursor:pointer;transition:.2s}
+  .audit-item:hover{border-color:var(--accent)}
+  .audit-item input{margin-right:10px;accent-color:var(--accent)}
+  .audit-item.checked{background:#f6efe3;border-color:var(--accent)}
+  .result{margin-top:18px;padding:16px;border-radius:12px;background:#fdf3e7;border-left:4px solid var(--accent);display:none}
+
+  /* slider */
+  .slider{position:relative;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.08)}
+  .slides{position:relative}
+  .slide{display:none}
+  .slide.active{display:block}
+  .slide img{width:100%;height:auto;max-height:78vh;object-fit:contain;background:#fff}
+  .slide-cap{padding:16px
